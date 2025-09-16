@@ -1,0 +1,31 @@
+{
+  "name": "react-class-to-function-transpiler",
+  "version": "1.0.0",
+  "description": "A Babel-based transpiler that converts React class components to functional components with Hooks",
+  "type": "module",
+  "main": "transpiler.js",
+  "bin": {
+    "rc2f": "src/cli.js"
+  },
+  "scripts": {
+    "build": "node transpiler.js",
+    "transpile": "node transpiler.js",
+    "start": "node transpiler.js",
+    "cli": "node src/cli.js"
+  },
+  "keywords": [
+    "babel",
+    "react",
+    "transpiler",
+    "hooks",
+    "ast"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/generator": "^7.28.3",
+    "@babel/parser": "^7.28.4",
+    "@babel/traverse": "^7.28.4",
+    "@babel/types": "^7.28.4"
+  }
+}
